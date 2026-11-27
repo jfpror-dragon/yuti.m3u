@@ -66,3 +66,5 @@ http://38.190.100.202:8000/play/a06r/index.m3u8
 
 #EXTINF:-1 tvg-id="542dtv.cl" tvg-logo="https://i.imgur.com/Tp7Um8p.png" group-title="HBO (PREMIUM)", HBO | HBO Xtreme
 http://38.190.100.202:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-name="El reino de los cielos (2005)" tvg-logo="http://redworld.pro:8880/images/0665e7f73e4ec7566c8c2c31933dcd2e.jpg" group-title="Acción",El reino de los cielos (2005)
+http://redworld.pro:8880/movie/Gx79604794/u52Wq7GXt4W9/546001.mkv
