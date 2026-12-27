@@ -5,14 +5,12 @@ https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1509dtv.cl" tvg-logo="https://i.imgur.com/fGXoQey.png" group-title="CINE & SERIES", CINE | Cinemax
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+
 #EXTINF:-1 tvg-id="217dtv.cl" tvg-logo="https://i.imgur.com/gjipdhn.png" group-title="CINE & SERIES", CINE | FX
 https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="208dtv.cl" tvg-logo="https://i.imgur.com/pD6DepH.png" group-title="CINE & SERIES", CINE | Sony Channel
 https://streaming.onnethn.com/SONY_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="1506dtv.cl" tvg-logo="https://i.imgur.com/nDIIun5.png" group-title="CINE & SERIES", CINE | Sony Movies
-http://190.61.47.54:8000/play/a040/index.m3u8
 
 #EXTINF:-1 tvg-id="518dtv.ar" tvg-logo="https://i.imgur.com/74qzq6R.png" group-title="CINE & SERIES", CINE | Space
 https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
@@ -66,5 +64,36 @@ http://38.190.100.202:8000/play/a06r/index.m3u8
 
 #EXTINF:-1 tvg-id="542dtv.cl" tvg-logo="https://i.imgur.com/Tp7Um8p.png" group-title="HBO (PREMIUM)", HBO | HBO Xtreme
 http://38.190.100.202:8000/play/a01d/index.m3u8
-#EXTINF:-1 tvg-name="El reino de los cielos (2005)" tvg-logo="http://redworld.pro:8880/images/0665e7f73e4ec7566c8c2c31933dcd2e.jpg" group-title="Acción",El reino de los cielos (2005)
-http://redworld.pro:8880/movie/Gx79604794/u52Wq7GXt4W9/546001.mkv
+
+#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-logo="https://i.imgur.com/dMe3re4.png" group-title="General",Azteca Internacional (1080p)
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+
+#EXTINF:-1 tvg-id="adn_40" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="General;Noticias",ADN 40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
+#EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="General",Azteca 7 (1080p)
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Series",Telemundo Accion
+https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-id="Telemundo.us@WKAQTV" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="General",Telemundo(1080p)
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+
+#EXTINF:-1 tvg-id="LasEstrellas.mx@SD" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="General",Las Estrellas (1080p)
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+
+#EXTINF:-1 tvg-id="5_mexico" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="General",Canal 5 (Mexico) XET-TDT (1080p)
+http://45.5.118.152:8000/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-id="ImagenTV.mx@SD" tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="General",Imagen TV (1080p)
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+
+#EXTINF:-1 tvg-id="MVSTV.mx@SD" tvg-logo="https://i.imgur.com/TcB37yV.png" group-title="General",MVS TV
+https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8
+
+#EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="General",EstrellaTV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalMasTV.pe@SD" tvg-logo="https://i.imgur.com/rdHygJ1.png" group-title="General",Canal Mas TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
